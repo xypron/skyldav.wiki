@@ -1,4 +1,4 @@
-# SkyldAV packages
+# Skyld AV packages
 
 ## Gentoo Linux
 
