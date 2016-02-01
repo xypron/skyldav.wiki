@@ -2,9 +2,7 @@
 
 ## Gentoo Linux
 
-Skyld AV is now available on Gentoo Linux as `app-antivirus/skyldav`:
-
-https://packages.gentoo.org/packages/app-antivirus/skyldav
+Skyld AV is now available on Gentoo Linux as [`app-antivirus/skyldav`](https://packages.gentoo.org/packages/app-antivirus/skyldav).
 
 ### Installation
 
